@@ -19,6 +19,7 @@ public class Employee {
     }
 
     public Employee(int employeeId, String name, String email, String department) {
+        setEmployeeId(employeeId);
         this.employeeId = employeeId;
         this.name = name;
         this.email = email;
@@ -26,6 +27,9 @@ public class Employee {
         this.isActive = true;
     }
 
+    public int getEmployeeId() {
+        return employeeId;
+    }
     public String getName() {
         return name;
     }
@@ -98,5 +102,29 @@ public class Employee {
         else {
             return "Senior";
         }
+    }
+
+    public int getBonusPercentage() {
+        if (yearsOfExperience < 1) {
+            return 0;
+        }
+        else if (yearsOfExperience < 3) {
+            return 5;
+        }
+        else if (yearsOfExperience < 5) {
+            return 10;
+        }
+        else {
+            return 15;
+        }
+    }
+
+    public void setEmployeeId(int employeeId) {
+        if (employeeId <= 0) {
+            throw new IllegalArgumentException(
+                    "Invalid ID"
+            );
+        }
+        this.employeeId = employeeId;
     }
 }

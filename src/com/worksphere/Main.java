@@ -7,6 +7,7 @@ public class Main {
 
         Employee emp1 = new Employee();
 
+        emp1.setEmployeeId(101);
         emp1.setName("Mahek Patel");
         emp1.setEmail("mahek@example.com");
         emp1.setDepartment("CyberSecurity");
@@ -41,6 +42,7 @@ public class Main {
 
         System.out.println("\nEmployee Details");
         System.out.println("-----------------");
+        System.out.println("Employee ID: " + emp.getEmployeeId());
         System.out.println("Name: " + emp.getName());
         System.out.println("Email: " + emp.getEmail());
         System.out.println("Department: " + emp.getDepartment());
@@ -48,6 +50,6 @@ public class Main {
         System.out.println("Experience: " + emp.getYearsOfExperience());
         System.out.println("Level: " + emp.getExperienceLevel());
         System.out.println("Age Category: " + emp.getAgeCategory());
-
+        System.out.println("Bonus: " + emp.getBonusPercentage() + "%");
     }
 }
